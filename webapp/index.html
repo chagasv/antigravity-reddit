@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reddit Viewer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        
+        <header class="app-header">
+            <div class="header-indicator">1/2</div>
+            <h1>Top Reddit Posts 🚀</h1>
+            <p>Os assuntos mais discutidos na última semana.</p>
+        </header>
+
+        <div class="tabs-container">
+            <button class="tab-button active" data-tab="n8n">r/n8n</button>
+            <button class="tab-button" data-tab="design">r/design</button>
+        </div>
+
+        <div class="content-container">
+            <!-- Os cards dos posts serão injetados aqui via JavaScript -->
+            <div id="loading" class="loading-indicator">Carregando posts...</div>
+            <div id="posts-wrapper" class="posts-wrapper"></div>
+        </div>
+
+        <footer class="app-footer">
+            <button class="action-btn" id="refresh-btn">
+                Atualizar Posts <span class="arrow">→</span>
+            </button>
+        </footer>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
